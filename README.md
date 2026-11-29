@@ -73,8 +73,6 @@ There's a small runnable example in [examples/quickstart.py](examples/quickstart
 
 ## How it works
 
-Roughly:
-
 1. Each subsample draws a window length w in [window_min, window_max] and m
    window positions. With `window_sampling="corrected"`, long and short
    windows end up covering the series equally on average.
