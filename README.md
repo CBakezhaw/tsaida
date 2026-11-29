@@ -69,7 +69,9 @@ live = model.score_stream(X_test)
 alarms = live > causal_threshold(train_scores, live, alpha=0.01, mode="shift")
 ```
 
-There's a small runnable example in [examples/quickstart.py](examples/quickstart.py).
+There's a toy example in [examples/quickstart.py](examples/quickstart.py), and
+[examples/smd.py](examples/smd.py) runs everything on a real server dataset (see
+[examples/README.md](examples/README.md)).
 
 ## How it works
 
