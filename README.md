@@ -144,10 +144,7 @@ factory = lambda k: WindowScorer(X.T, X_train.T, [ranking[0]], np.random.default
 best = grid_search(factory, peak=s + w // 2, domain=(s - 200, s + w + 200), max_len=400)["best"]
 ```
 
-Honest caveat: on SMD, TIX was better than picking channels at random, but
-not better than just ranking channels by their own score (`marginal_scores`)
-or by max |z|. The boundary search helps when an alarm is badly placed, and
-can make a good one worse.
+
 
 ## Tests
 
