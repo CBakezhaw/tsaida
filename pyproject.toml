@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tsaida"
+version = "0.1.0"
+description = "Time-series anomaly detection with AIDA isolation scores on Fourier-thresholded subsequences"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "C.A.Bakker" }]
+keywords = ["anomaly detection", "time series", "isolation", "AIDA", "fourier"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.22"]
+
+[project.optional-dependencies]
+stream = ["pandas>=1.4"]
+transforms = ["scipy>=1.8", "PyWavelets>=1.3"]
+all = ["pandas>=1.4", "scipy>=1.8", "PyWavelets>=1.3"]
+dev = ["pandas>=1.4", "scipy>=1.8", "PyWavelets>=1.3", "pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/CBakezhaw/tsaida"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tsaida"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
