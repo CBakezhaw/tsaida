@@ -7,7 +7,7 @@ name = "tsaida"
 version = "0.1.0"
 description = "Time-series anomaly detection with AIDA isolation scores on Fourier-thresholded subsequences"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "C.A.Bakker" }]
 keywords = ["anomaly detection", "time series", "isolation", "AIDA", "fourier"]
 classifiers = [
